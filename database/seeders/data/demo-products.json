@@ -1,0 +1,962 @@
+[
+ {
+  "name": "Nendoroid Frieren",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 850000,
+  "buy": 640000,
+  "stock": 6,
+  "featured": 1,
+  "q": "Nendoroid Frieren 2367 Good Smile",
+  "desc": "Nendoroid Frieren dari anime Sousou no Frieren, tinggi sekitar 10 cm. Termasuk tongkat sihir, wajah ekspresi tambahan dan buku grimoire. Cocok untuk koleksi rak meja.",
+  "kw": [
+   "frieren"
+  ],
+  "img": 0
+ },
+ {
+  "name": "figma Gojo Satoru",
+  "cat": "Action Figure",
+  "brand": "Max Factory",
+  "sell": 1450000,
+  "buy": 1100000,
+  "stock": 3,
+  "featured": 1,
+  "q": "figma Gojo Satoru Jujutsu Kaisen Max Factory",
+  "desc": "Action figure figma Gojo Satoru (Jujutsu Kaisen) tinggi sekitar 15 cm dengan sendi artikulasi penuh. Termasuk efek Hollow Purple, tangan alternatif dan wajah dengan penutup mata.",
+  "kw": [
+   "gojo"
+  ],
+  "img": 1
+ },
+ {
+  "name": "ARTFX J Levi Ackerman",
+  "cat": "Action Figure",
+  "brand": "Kotobukiya",
+  "sell": 2350000,
+  "buy": 1850000,
+  "stock": 1,
+  "featured": 0,
+  "q": "Kotobukiya ARTFX J Levi Attack on Titan statue",
+  "desc": "Statue skala 1/8 Levi Ackerman dari Attack on Titan dengan pose aksi gear 3D maneuver. Detail jubah Survey Corps dan base bertema reruntuhan tembok.",
+  "kw": [
+   "levi"
+  ],
+  "img": 2
+ },
+ {
+  "name": "Grandista Monkey D. Luffy",
+  "cat": "Action Figure",
+  "brand": "Banpresto",
+  "sell": 495000,
+  "buy": 360000,
+  "stock": 12,
+  "featured": 0,
+  "q": "Grandista Luffy One Piece figure",
+  "desc": "Prize figure Monkey D. Luffy (One Piece) dari Banpresto dengan pose aksi dan efek tinju api. Bahan PVC berkualitas, tinggi sekitar 17 cm.",
+  "kw": [
+   "luffy"
+  ],
+  "img": 3
+ },
+ {
+  "name": "HG 1/144 Gundam Aerial",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 265000,
+  "buy": 190000,
+  "stock": 15,
+  "featured": 1,
+  "q": "HG 1/144 Gundam Aerial Bandai box",
+  "desc": "Model kit High Grade 1/144 Gundam Aerial dari The Witch from Mercury. Snap-fit tanpa lem, warna sudah dibedakan per runner, termasuk beam rifle dan shield GUND-bit.",
+  "kw": [
+   "aerial"
+  ],
+  "img": 4
+ },
+ {
+  "name": "RG 1/144 Nu Gundam",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 690000,
+  "buy": 520000,
+  "stock": 3,
+  "featured": 0,
+  "q": "RG Nu Gundam 1/144 box",
+  "desc": "Real Grade 1/144 RX-93 Nu Gundam dengan inner frame detail dan 6 fin funnel yang bisa dibuka. Cocok untuk builder yang mau tantangan level menengah.",
+  "kw": [
+   "nugundam",
+   "rx93"
+  ],
+  "img": 5
+ },
+ {
+  "name": "MG 1/100 Strike Freedom 2.0",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 1250000,
+  "buy": 950000,
+  "stock": 0,
+  "type": "pre_order",
+  "po_days": 20,
+  "release": "Februari 2027",
+  "q": "MG 1/100 Strike Freedom Gundam Ver 2.0",
+  "desc": "Master Grade 1/100 Strike Freedom Gundam Ver.2.0 dengan sayap DRAGOON bercat metalik dan frame emas. Pre-order, estimasi rilis Februari 2027.",
+  "kw": [
+   "strikefreedom"
+  ],
+  "img": 6,
+  "featured": 1
+ },
+ {
+  "name": "Scale Figure Makima 1/7",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 3200000,
+  "buy": 2500000,
+  "stock": 0,
+  "type": "pre_order",
+  "po_days": 30,
+  "release": "Maret 2027",
+  "q": "Makima 1/7 scale figure Chainsaw Man",
+  "desc": "Scale figure 1/7 Makima dari Chainsaw Man, tinggi sekitar 25 cm. Detail kemeja dan dasi yang rapi dengan ekspresi tatapan khas. Pre-order, estimasi rilis Maret 2027.",
+  "kw": [
+   "makima"
+  ],
+  "img": 7,
+  "featured": 1
+ },
+ {
+  "name": "Acrylic Stand Bocchi",
+  "cat": "Accessories",
+  "brand": "Aniplex",
+  "sell": 135000,
+  "buy": 85000,
+  "stock": 20,
+  "featured": 0,
+  "q": "Bocchi the Rock acrylic stand Hitori Gotoh",
+  "desc": "Acrylic stand Hitori Gotoh (Bocchi the Rock!) tinggi sekitar 15 cm. Cetak dua sisi dengan base yang bisa dilepas, pas untuk pajangan meja kerja.",
+  "kw": [
+   "bocchi",
+   "gotoh",
+   "hitori"
+  ],
+  "img": 8
+ },
+ {
+  "name": "T-Shirt Jujutsu Kaisen",
+  "cat": "Apparel / T-Shirt",
+  "brand": "UNIQLO UT",
+  "sell": 159000,
+  "buy": 105000,
+  "stock": 18,
+  "featured": 0,
+  "q": "Uniqlo UT Jujutsu Kaisen t-shirt",
+  "desc": "Kaos katun Jujutsu Kaisen dengan sablon karakter Itadori dan Gojo. Bahan katun combed adem, tersedia ukuran S sampai XL.",
+  "kw": [
+   "jujutsu",
+   "jjk"
+  ],
+  "img": 9
+ },
+ {
+  "name": "Tamiya Panel Line Accent Color Black",
+  "cat": "Accessories",
+  "brand": "Tamiya",
+  "sell": 75000,
+  "buy": 50000,
+  "stock": 22,
+  "featured": 0,
+  "q": "Tamiya Panel Line Accent Color Black 87131",
+  "desc": "Cairan panel line Tamiya Black 40 ml dengan kuas di tutup botol. Mengalir sendiri ke garis panel untuk hasil rapi.",
+  "kw": [
+   "panelline",
+   "tamiya"
+  ],
+  "img": 60
+ },
+ {
+  "name": "Gundam Marker Basic Set",
+  "cat": "Accessories",
+  "brand": "Bandai",
+  "sell": 145000,
+  "buy": 95000,
+  "stock": 14,
+  "featured": 0,
+  "q": "Gundam Marker Basic Set GM20",
+  "desc": "Set spidol Gundam Marker dasar isi 6 warna untuk detail panel line dan touch-up warna gunpla.",
+  "kw": [
+   "gundammarker",
+   "marker"
+  ],
+  "img": 59
+ },
+ {
+  "name": "God Hand Ultimate Nipper SPN-120",
+  "cat": "Accessories",
+  "brand": "God Hand",
+  "sell": 950000,
+  "buy": 760000,
+  "stock": 5,
+  "featured": 0,
+  "q": "God Hand SPN-120 nipper",
+  "desc": "Nipper single-blade God Hand SPN-120 buatan Jepang, potongan super bersih tanpa bekas putih. Alat favorit builder gunpla.",
+  "kw": [
+   "spn",
+   "godhand",
+   "nipper"
+  ],
+  "img": 58
+ },
+ {
+  "name": "Keychain Rubber Anya",
+  "cat": "Accessories",
+  "brand": "Movic",
+  "sell": 65000,
+  "buy": 38000,
+  "stock": 30,
+  "featured": 0,
+  "q": "Anya Forger rubber keychain",
+  "desc": "Gantungan kunci rubber Anya Forger dengan ekspresi lucu. Ukuran sekitar 6 cm, cocok untuk tas atau kunci motor.",
+  "kw": [
+   "anya"
+  ],
+  "img": 57
+ },
+ {
+  "name": "Acrylic Stand Frieren",
+  "cat": "Accessories",
+  "brand": "Aniplex",
+  "sell": 145000,
+  "buy": 90000,
+  "stock": 18,
+  "featured": 0,
+  "q": "Frieren acrylic stand",
+  "desc": "Acrylic stand Frieren tinggi sekitar 15 cm, cetak bening dua sisi dengan base bermotif sihir.",
+  "kw": [
+   "frieren"
+  ],
+  "img": 55
+ },
+ {
+  "name": "Hoodie Akatsuki Naruto",
+  "cat": "Apparel / T-Shirt",
+  "brand": "Cospa",
+  "sell": 385000,
+  "buy": 260000,
+  "stock": 9,
+  "featured": 0,
+  "q": "Akatsuki cloud hoodie Naruto black red",
+  "desc": "Hoodie hitam motif awan merah Akatsuki (Naruto Shippuden). Bahan fleece hangat dengan kantong depan.",
+  "kw": [
+   "akatsuki"
+  ],
+  "img": 54
+ },
+ {
+  "name": "UT One Piece T-Shirt",
+  "cat": "Apparel / T-Shirt",
+  "brand": "UNIQLO UT",
+  "sell": 249000,
+  "buy": 175000,
+  "stock": 12,
+  "featured": 0,
+  "q": "Uniqlo UT One Piece t-shirt",
+  "desc": "Kaos UNIQLO UT One Piece dengan sablon Straw Hat Pirates. Bahan katun tebal, nyaman dipakai harian.",
+  "kw": [
+   "onepiece",
+   "luffy"
+  ],
+  "img": 53
+ },
+ {
+  "name": "UT SPY x FAMILY T-Shirt",
+  "cat": "Apparel / T-Shirt",
+  "brand": "UNIQLO UT",
+  "sell": 249000,
+  "buy": 175000,
+  "stock": 15,
+  "featured": 0,
+  "q": "Uniqlo UT SPY x FAMILY t-shirt",
+  "desc": "Kaos UNIQLO UT kolaborasi SPY x FAMILY dengan grafis keluarga Forger. Katun 100%, regular fit.",
+  "kw": [
+   "spy",
+   "forger",
+   "anya"
+  ],
+  "img": 52
+ },
+ {
+  "name": "Novel Your Name. (English)",
+  "cat": "Manga / Light Novel",
+  "brand": "Yen Press",
+  "sell": 185000,
+  "buy": 130000,
+  "stock": 6,
+  "featured": 0,
+  "q": "your name novel Makoto Shinkai Yen Press",
+  "desc": "Light novel Your Name. karya Makoto Shinkai edisi bahasa Inggris terbitan Yen Press. Paperback, kondisi baru.",
+  "kw": [
+   "yourname",
+   "kiminonawa"
+  ],
+  "img": 51
+ },
+ {
+  "name": "Komik Doraemon Vol. 1",
+  "cat": "Manga / Light Novel",
+  "brand": "Elex Media Komputindo",
+  "sell": 35000,
+  "buy": 24000,
+  "stock": 25,
+  "featured": 0,
+  "q": "komik Doraemon 1 Elex Media",
+  "desc": "Komik klasik Doraemon volume 1 edisi bahasa Indonesia. Bacaan ringan untuk semua umur.",
+  "kw": [
+   "doraemon"
+  ],
+  "img": 50
+ },
+ {
+  "name": "Komik Detective Conan Vol. 100",
+  "cat": "Manga / Light Novel",
+  "brand": "Elex Media Komputindo",
+  "sell": 40000,
+  "buy": 28000,
+  "stock": 30,
+  "featured": 0,
+  "q": "komik Detective Conan 100 Elex Media",
+  "desc": "Komik Detektif Conan volume 100 edisi bahasa Indonesia dari Elex Media Komputindo. Kondisi baru bersegel.",
+  "kw": [
+   "conan"
+  ],
+  "img": 47
+ },
+ {
+  "name": "Komik SPY x FAMILY Vol. 1",
+  "cat": "Manga / Light Novel",
+  "brand": "Elex Media Komputindo",
+  "sell": 45000,
+  "buy": 32000,
+  "stock": 35,
+  "featured": 0,
+  "q": "komik SPY x FAMILY 1 Elex Media",
+  "desc": "Komik SPY x FAMILY volume 1 bahasa Indonesia. Awal kisah keluarga Forger: mata-mata, pembunuh bayaran dan anak telepati.",
+  "kw": [
+   "spyxfamily",
+   "spy"
+  ],
+  "img": 48
+ },
+ {
+  "name": "Komik One Piece Vol. 105",
+  "cat": "Manga / Light Novel",
+  "brand": "Elex Media Komputindo",
+  "sell": 45000,
+  "buy": 32000,
+  "stock": 40,
+  "featured": 0,
+  "q": "komik One Piece 105 Elex Media",
+  "desc": "Komik One Piece volume 105 terbitan resmi Elex Media Komputindo, bahasa Indonesia. Segel plastik baru.",
+  "kw": [
+   "onepiece"
+  ],
+  "img": 46
+ },
+ {
+  "name": "Komik Frieren Vol. 1",
+  "cat": "Manga / Light Novel",
+  "brand": "Elex Media Komputindo",
+  "sell": 48000,
+  "buy": 34000,
+  "stock": 28,
+  "featured": 0,
+  "q": "komik Frieren 1 Elex Media",
+  "desc": "Komik Frieren: Beyond Journey's End volume 1 terbitan Elex Media. Petualangan penyihir elf setelah sang pahlawan tiada.",
+  "kw": [
+   "frieren"
+  ],
+  "img": 49
+ },
+ {
+  "name": "Plush Pochita",
+  "cat": "Accessories",
+  "brand": "SEGA",
+  "sell": 265000,
+  "buy": 180000,
+  "stock": 12,
+  "featured": 0,
+  "q": "Pochita plush Chainsaw Man",
+  "desc": "Boneka plush Pochita dari Chainsaw Man ukuran sekitar 25 cm. Bahan lembut, gergaji dari kain yang aman.",
+  "kw": [
+   "pochita"
+  ],
+  "img": 56
+ },
+ {
+  "name": "RG 1/144 Nu Gundam (Second)",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 450000,
+  "buy": 300000,
+  "stock": 1,
+  "cond": "second",
+  "featured": 0,
+  "q": "RG Nu Gundam built model",
+  "desc": "Barang second: RG 1/144 Nu Gundam sudah dirakit rapi, lengkap dengan fin funnel dan box. Ada sedikit bekas nub, tanpa part hilang.",
+  "kw": [
+   "nugundam",
+   "rx93"
+  ],
+  "img": 45
+ },
+ {
+  "name": "Figure-rise Standard Son Goku",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 360000,
+  "buy": 260000,
+  "stock": 6,
+  "featured": 0,
+  "q": "Figure-rise Standard Super Saiyan Son Goku",
+  "desc": "Model kit Figure-rise Standard Super Saiyan Son Goku (Dragon Ball Z), dirakit tanpa lem dengan rambut emas dan baju oranye khas.",
+  "kw": [
+   "goku",
+   "figurerise"
+  ],
+  "img": 44
+ },
+ {
+  "name": "Entry Grade RX-78-2 Gundam",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 175000,
+  "buy": 120000,
+  "stock": 20,
+  "featured": 0,
+  "q": "Entry Grade 1/144 RX-78-2 Gundam",
+  "desc": "Entry Grade 1/144 RX-78-2 Gundam, kit untuk pemula: dirakit dengan tangan tanpa nipper dan tetap poseable.",
+  "kw": [
+   "entrygrade",
+   "rx78"
+  ],
+  "img": 42
+ },
+ {
+  "name": "SD Gundam EX-Standard Unicorn",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 115000,
+  "buy": 75000,
+  "stock": 16,
+  "featured": 0,
+  "q": "SD Gundam EX-Standard Unicorn Gundam",
+  "desc": "SD Gundam EX-Standard Unicorn Gundam mode destroy, kit mungil yang bisa dirakit dalam 30 menit.",
+  "kw": [
+   "unicorn"
+  ],
+  "img": 41
+ },
+ {
+  "name": "HG 1/144 Zaku II",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 240000,
+  "buy": 170000,
+  "stock": 10,
+  "featured": 0,
+  "q": "HGUC Zaku II 1/144 Bandai",
+  "desc": "High Grade 1/144 Zaku II, mobile suit klasik pasukan Zeon dengan mono-eye, Zaku machine gun dan heat hawk. Cocok untuk diorama.",
+  "kw": [
+   "zaku"
+  ],
+  "img": 34
+ },
+ {
+  "name": "HG 1/144 RX-78-2 Gundam",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 250000,
+  "buy": 180000,
+  "stock": 14,
+  "featured": 0,
+  "q": "HGUC 1/144 RX-78-2 Gundam Revive",
+  "desc": "High Grade 1/144 RX-78-2 Gundam versi Revive, gundam klasik yang cocok untuk pemula. Termasuk beam rifle, bazooka dan shield.",
+  "kw": [
+   "rx782",
+   "rx78"
+  ],
+  "img": 32
+ },
+ {
+  "name": "HG 1/144 Barbatos Lupus Rex",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 285000,
+  "buy": 205000,
+  "stock": 6,
+  "featured": 0,
+  "q": "HG 1/144 Gundam Barbatos Lupus Rex",
+  "desc": "High Grade 1/144 Gundam Barbatos Lupus Rex (Iron-Blooded Orphans) dengan ekor gergaji dan cakar besar.",
+  "kw": [
+   "lupus"
+  ],
+  "img": 35
+ },
+ {
+  "name": "HG 1/144 Gundam Calibarn",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 295000,
+  "buy": 210000,
+  "stock": 8,
+  "featured": 0,
+  "q": "HG 1/144 Gundam Calibarn Bandai",
+  "desc": "High Grade 1/144 Gundam Calibarn dari The Witch from Mercury dengan bit-on form. Warna putih biru yang bersih.",
+  "kw": [
+   "calibarn"
+  ],
+  "img": 33
+ },
+ {
+  "name": "RG 1/144 RX-78-2 Ver.2.0",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 480000,
+  "buy": 350000,
+  "stock": 7,
+  "featured": 0,
+  "q": "RG 1/144 RX-78-2 Gundam Ver 2.0",
+  "desc": "Real Grade 1/144 RX-78-2 Gundam Ver.2.0 dengan inner frame baru dan proporsi yang lebih modern.",
+  "kw": [
+   "rx782",
+   "rx78"
+  ],
+  "img": 36
+ },
+ {
+  "name": "RG 1/144 Strike Freedom Gundam",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 650000,
+  "buy": 480000,
+  "stock": 4,
+  "featured": 0,
+  "q": "RG Strike Freedom Gundam 1/144 Bandai",
+  "desc": "Real Grade 1/144 Strike Freedom Gundam dengan frame emas dan sayap DRAGOON yang bisa dilebarkan.",
+  "kw": [
+   "strikefreedom"
+  ],
+  "img": 37
+ },
+ {
+  "name": "MG 1/100 Gundam Barbatos",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 720000,
+  "buy": 540000,
+  "stock": 3,
+  "featured": 0,
+  "q": "MG 1/100 Gundam Barbatos",
+  "desc": "Master Grade 1/100 Gundam Barbatos dengan frame Gundam Frame detail dan mace raksasa. Termasuk part untuk form 1 sampai 6.",
+  "kw": [
+   "barbatos"
+  ],
+  "img": 38
+ },
+ {
+  "name": "HG 1/144 GQuuuuuuX",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 330000,
+  "buy": 240000,
+  "stock": 0,
+  "type": "pre_order",
+  "po_days": 15,
+  "release": "Januari 2027",
+  "q": "HG 1/144 GQuuuuuuX Gundam",
+  "desc": "High Grade 1/144 GQuuuuuuX dari seri Mobile Suit Gundam GQuuuuuuX. Pre-order restock Januari 2027.",
+  "kw": [
+   "gquuuuuux",
+   "gqx"
+  ],
+  "img": 43,
+  "featured": 0
+ },
+ {
+  "name": "MG 1/100 Sazabi Ver.Ka",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 1550000,
+  "buy": 1200000,
+  "stock": 2,
+  "featured": 1,
+  "q": "MG 1/100 Sazabi Ver.Ka",
+  "desc": "Master Grade 1/100 Sazabi Ver.Ka karya desain Hajime Katoki. Ukuran besar dengan funnel dan cockpit pilot Char.",
+  "kw": [
+   "sazabi"
+  ],
+  "img": 39
+ },
+ {
+  "name": "PG Unleashed RX-78-2",
+  "cat": "Gunpla",
+  "brand": "Bandai",
+  "sell": 4650000,
+  "buy": 3700000,
+  "stock": 1,
+  "featured": 1,
+  "q": "PG Unleashed 1/60 RX-78-2 Gundam",
+  "desc": "Perfect Grade Unleashed 1/60 RX-78-2 Gundam, kit paling detail dengan 5 tahap perakitan dan LED unit opsional. Puncak koleksi gunpla.",
+  "kw": [
+   "unleashed"
+  ],
+  "img": 40
+ },
+ {
+  "name": "Noodle Stopper Anya Forger",
+  "cat": "Action Figure",
+  "brand": "FuRyu",
+  "sell": 285000,
+  "buy": 195000,
+  "stock": 8,
+  "featured": 0,
+  "q": "FuRyu Noodle Stopper Anya Forger",
+  "desc": "Figure Noodle Stopper Anya Forger, bisa dipasang di atas cup mie instan sebagai penahan tutup. Tinggi sekitar 14 cm.",
+  "kw": [
+   "noodle",
+   "anya"
+  ],
+  "img": 29
+ },
+ {
+  "name": "Coreful Rem",
+  "cat": "Action Figure",
+  "brand": "Taito",
+  "sell": 320000,
+  "buy": 225000,
+  "stock": 7,
+  "featured": 0,
+  "q": "Taito Coreful figure Rem Re:Zero",
+  "desc": "Prize figure Taito Coreful Rem (Re:Zero) dengan seragam maid. Tinggi sekitar 20 cm, pas untuk koleksi waifu harga bersahabat.",
+  "kw": [
+   "coreful",
+   "rezero"
+  ],
+  "img": 28
+ },
+ {
+  "name": "Luminasta Hatsune Miku",
+  "cat": "Action Figure",
+  "brand": "SEGA",
+  "sell": 350000,
+  "buy": 245000,
+  "stock": 10,
+  "featured": 0,
+  "q": "Luminasta Hatsune Miku",
+  "desc": "Prize figure SEGA Luminasta Hatsune Miku tinggi sekitar 18 cm. Bahan PVC dengan efek rambut tergerai.",
+  "kw": [
+   "miku",
+   "luminasta"
+  ],
+  "img": 27
+ },
+ {
+  "name": "Vibration Stars Uzumaki Naruto",
+  "cat": "Action Figure",
+  "brand": "Banpresto",
+  "sell": 330000,
+  "buy": 230000,
+  "stock": 11,
+  "featured": 0,
+  "q": "Banpresto Vibration Stars Uzumaki Naruto figure",
+  "desc": "Prize figure Vibration Stars Naruto Uzumaki dengan pose dinamis siap Rasengan. Tinggi sekitar 15 cm.",
+  "kw": [
+   "naruto"
+  ],
+  "img": 25
+ },
+ {
+  "name": "Grandista Roronoa Zoro",
+  "cat": "Action Figure",
+  "brand": "Banpresto",
+  "sell": 510000,
+  "buy": 370000,
+  "stock": 9,
+  "featured": 0,
+  "q": "Banpresto Grandista Roronoa Zoro figure",
+  "desc": "Prize figure Grandista Roronoa Zoro (One Piece) tinggi sekitar 28 cm dengan tiga pedang. Pose tenang khas swordsman.",
+  "kw": [
+   "zoro"
+  ],
+  "img": 24
+ },
+ {
+  "name": "Ichibansho Son Goku Super Saiyan",
+  "cat": "Action Figure",
+  "brand": "Bandai Spirits",
+  "sell": 690000,
+  "buy": 510000,
+  "stock": 4,
+  "featured": 0,
+  "q": "Ichibansho Super Saiyan Goku figure",
+  "desc": "Figure Ichibansho Son Goku Super Saiyan (Dragon Ball Z) tinggi sekitar 20 cm dengan aura rambut emas. Finishing cat gradasi berkualitas.",
+  "kw": [
+   "goku",
+   "ichibansho"
+  ],
+  "img": 26
+ },
+ {
+  "name": "POP UP PARADE Hatsune Miku",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 590000,
+  "buy": 440000,
+  "stock": 8,
+  "featured": 0,
+  "q": "POP UP PARADE Hatsune Miku figure",
+  "desc": "POP UP PARADE Hatsune Miku dengan kuncir panjang khas berwarna tosca. Tinggi sekitar 17 cm, tanpa perakitan.",
+  "kw": [
+   "miku"
+  ],
+  "img": 21
+ },
+ {
+  "name": "POP UP PARADE Makima",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 620000,
+  "buy": 460000,
+  "stock": 6,
+  "featured": 0,
+  "q": "POP UP PARADE Makima Chainsaw Man",
+  "desc": "POP UP PARADE Makima (Chainsaw Man) tinggi sekitar 17 cm dalam pose berdiri santai. Pas jadi pelengkap koleksi Chainsaw Man.",
+  "kw": [
+   "makima"
+  ],
+  "img": 20
+ },
+ {
+  "name": "POP UP PARADE Anya Forger",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 560000,
+  "buy": 410000,
+  "stock": 10,
+  "featured": 0,
+  "q": "POP UP PARADE Anya Forger",
+  "desc": "Figure POP UP PARADE Anya Forger tinggi sekitar 15 cm dengan pose ceria. Seri harga terjangkau dengan kualitas cat yang rapi.",
+  "kw": [
+   "anya"
+  ],
+  "img": 19
+ },
+ {
+  "name": "ARTFX J Eren Yeager",
+  "cat": "Action Figure",
+  "brand": "Kotobukiya",
+  "sell": 2250000,
+  "buy": 1750000,
+  "stock": 2,
+  "featured": 0,
+  "q": "ARTFX J Eren Yeager",
+  "desc": "Statue ARTFX J skala 1/8 Eren Yeager (Attack on Titan) dengan seragam Survey Corps dan pedang ODM. Detail kain dicat manual.",
+  "kw": [
+   "eren"
+  ],
+  "img": 23
+ },
+ {
+  "name": "figma Kirito",
+  "cat": "Action Figure",
+  "brand": "Max Factory",
+  "sell": 1350000,
+  "buy": 1020000,
+  "stock": 3,
+  "featured": 0,
+  "q": "figma Kirito Sword Art Online",
+  "desc": "figma Kirito (Sword Art Online) dengan pedang Elucidator dan Dark Repulser serta efek tebasan. Termasuk stand figma.",
+  "kw": [
+   "kirito"
+  ],
+  "img": 18
+ },
+ {
+  "name": "Nendoroid Denji",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 830000,
+  "buy": 620000,
+  "stock": 6,
+  "featured": 0,
+  "q": "Nendoroid Denji Chainsaw Man 1560",
+  "desc": "Nendoroid Denji (Chainsaw Man) dengan part kepala Chainsaw Man yang bisa ditukar dan figur mini Pochita. Tinggi sekitar 10 cm.",
+  "kw": [
+   "denji"
+  ],
+  "img": 14
+ },
+ {
+  "name": "Nendoroid Marin Kitagawa",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 860000,
+  "buy": 650000,
+  "stock": 4,
+  "featured": 0,
+  "q": "Nendoroid Marin Kitagawa 1836",
+  "desc": "Nendoroid Marin Kitagawa dari My Dress-Up Darling dengan seragam sekolah. Termasuk smartphone, wajah tersenyum dan pose tangan peace.",
+  "kw": [
+   "marin",
+   "kitagawa"
+  ],
+  "img": 13
+ },
+ {
+  "name": "Nendoroid Tanjiro Kamado",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 790000,
+  "buy": 590000,
+  "stock": 7,
+  "featured": 0,
+  "q": "Nendoroid Tanjiro Kamado 1193",
+  "desc": "Nendoroid Tanjiro Kamado dari Kimetsu no Yaiba dengan efek Water Breathing, pedang nichirin dan kotak kayu Nezuko. Tinggi sekitar 10 cm.",
+  "kw": [
+   "tanjiro"
+  ],
+  "img": 12
+ },
+ {
+  "name": "Nendoroid Hitori Gotoh",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 840000,
+  "buy": 630000,
+  "stock": 5,
+  "featured": 0,
+  "q": "Nendoroid Hitori Gotoh Bocchi the Rock",
+  "desc": "Nendoroid Hitori Gotoh (Bocchi the Rock!) lengkap dengan gitar Les Paul hitam dan wajah panik. Tinggi sekitar 10 cm dengan stand transparan.",
+  "kw": [
+   "bocchi",
+   "gotoh",
+   "hitori"
+  ],
+  "img": 11
+ },
+ {
+  "name": "Nendoroid Fern",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 860000,
+  "buy": 650000,
+  "stock": 0,
+  "type": "pre_order",
+  "po_days": 25,
+  "release": "April 2027",
+  "q": "Nendoroid Fern Frieren",
+  "desc": "Nendoroid Fern, murid Frieren, dengan tongkat sihir dan efek Zoltraak. Tinggi sekitar 10 cm. Pre-order, estimasi rilis April 2027.",
+  "kw": [
+   "fern"
+  ],
+  "img": 16,
+  "featured": 0
+ },
+ {
+  "name": "S.H.Figuarts Son Goku",
+  "cat": "Action Figure",
+  "brand": "Bandai Spirits",
+  "sell": 950000,
+  "buy": 720000,
+  "stock": 0,
+  "type": "pre_order",
+  "po_days": 18,
+  "release": "Januari 2027",
+  "q": "S.H.Figuarts Son Goku Dragon Ball",
+  "desc": "S.H.Figuarts Son Goku dengan efek Kamehameha dan tangan alternatif. Pre-order batch Januari 2027.",
+  "kw": [
+   "goku"
+  ],
+  "img": 31,
+  "featured": 0
+ },
+ {
+  "name": "figma Link Tears of the Kingdom",
+  "cat": "Action Figure",
+  "brand": "Max Factory",
+  "sell": 1650000,
+  "buy": 1260000,
+  "stock": 2,
+  "featured": 1,
+  "q": "figma Link Tears of the Kingdom ver",
+  "desc": "figma Link versi Tears of the Kingdom dengan lengan Ultrahand, Master Sword, perisai dan busur. Artikulasi penuh, tinggi sekitar 15 cm.",
+  "kw": [
+   "link",
+   "zelda"
+  ],
+  "img": 17
+ },
+ {
+  "name": "Nendoroid Anya Forger",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 820000,
+  "buy": 610000,
+  "stock": 9,
+  "featured": 1,
+  "q": "Nendoroid Anya Forger 1902",
+  "desc": "Nendoroid Anya Forger dari SPY x FAMILY, tinggi sekitar 10 cm. Termasuk wajah 'heh', boneka Chimera dan kacang tanah. Salah satu nendoroid paling laris di toko.",
+  "kw": [
+   "anya"
+  ],
+  "img": 10
+ },
+ {
+  "name": "1/7 Scale Frieren",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 3450000,
+  "buy": 2700000,
+  "stock": 2,
+  "featured": 1,
+  "q": "Frieren 1/7 scale figure Good Smile Company",
+  "desc": "Scale figure 1/7 Frieren duduk di atas reruntuhan dengan detail jubah dan rambut transparan. Tinggi sekitar 20 cm, base dioramik.",
+  "kw": [
+   "frieren"
+  ],
+  "img": 22
+ },
+ {
+  "name": "S.H.Figuarts Luffy Gear 5",
+  "cat": "Action Figure",
+  "brand": "Bandai Spirits",
+  "sell": 1150000,
+  "buy": 880000,
+  "stock": 3,
+  "featured": 1,
+  "q": "S.H.Figuarts Monkey D. Luffy Gear 5",
+  "desc": "Action figure S.H.Figuarts Monkey D. Luffy Gear 5 dengan banyak wajah ekspresi dan efek awan. Artikulasi sangat luwes, tinggi sekitar 15 cm.",
+  "kw": [
+   "luffy",
+   "gear5"
+  ],
+  "img": 30
+ },
+ {
+  "name": "Nendoroid Ai Hoshino",
+  "cat": "Action Figure",
+  "brand": "Good Smile Company",
+  "sell": 870000,
+  "buy": 660000,
+  "stock": 5,
+  "featured": 1,
+  "q": "Ai Hoshino nendoroid 2117",
+  "desc": "Nendoroid Ai Hoshino dari Oshi no Ko dengan kostum idol dan mata bintang khas. Termasuk mikrofon, light stick dan wajah mengedip.",
+  "kw": [
+   "hoshino",
+   "oshinoko"
+  ],
+  "img": 15
+ }
+]

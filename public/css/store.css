@@ -662,7 +662,8 @@ main { padding-top: var(--header-h); min-height: 70vh; }
 .qr-box canvas, .qr-box img { width: 100% !important; height: 100% !important; }
 .qr-box::after { content: ""; position: absolute; left: 16px; right: 16px; top: 16px; height: 3px; background: var(--pink); box-shadow: 0 0 14px var(--pink); animation: scanline 2.4s ease-in-out infinite; }
 @keyframes scanline { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(224px); } }
-.va-card { padding: 1.4rem; border-radius: 18px; background: linear-gradient(135deg, #10213f, #1d0f34); border: 1px solid rgba(34, 228, 255, .3); }
+.va-card { padding: 1.4rem; border-radius: 18px; background: linear-gradient(135deg, #10213f, #1d0f34); border: 1px solid rgba(34, 228, 255, .3); color: #f3f1ff; }
+.va-card .muted { color: rgba(243, 241, 255, .7); } /* kartu selalu gelap: teks tetap terang di mode terang */
 .va-number { display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-family: var(--font-mono); font-size: clamp(1.1rem, 4vw, 1.6rem); letter-spacing: .12em; margin-top: .4rem; }
 .credit-card {
     position: relative; aspect-ratio: 1.586; max-width: 380px; border-radius: 20px; padding: 1.4rem; margin-bottom: 1.4rem;
