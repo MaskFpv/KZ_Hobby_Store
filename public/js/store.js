@@ -188,7 +188,12 @@
             else Object.assign(card.style, { opacity: s.opacity, zIndex: s.zIndex });
         });
         place(false);
-        if (cards.length > 1 && motion) setInterval(() => { start = (start + 1) % cards.length; place(true); }, 3600);
+        // Hero di luar layar / tab tersembunyi: karosel berhenti (tidak terlihat), lanjut saat kembali
+        const stage = cards[0].closest('.hero') || cards[0].parentElement;
+        if (cards.length > 1 && motion) setInterval(() => {
+            if (document.hidden || stage.classList.contains('is-offscreen')) return;
+            start = (start + 1) % cards.length; place(true);
+        }, 3600);
     }
 
     /* ---------- Tilt 3D & tombol magnet (mouse saja) ---------- */
@@ -704,6 +709,12 @@
             petals.appendChild(p);
         }
         hero.prepend(petals);
+    }
+
+    /* ---------- Jeda animasi berulang yang sedang di luar layar (lihat .is-offscreen di CSS) ---------- */
+    if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => entries.forEach((e) => e.target.classList.toggle('is-offscreen', !e.isIntersecting)));
+        document.querySelectorAll('.hero, .marquee, .spot-ring').forEach((el) => io.observe(el));
     }
 
     /* ---------- Mulai ---------- */

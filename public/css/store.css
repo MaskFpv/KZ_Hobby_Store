@@ -132,16 +132,17 @@ body::before {
         radial-gradient(40vw 40vh at 50% 110%, rgba(155, 107, 255, .14), transparent 60%);
 }
 body::after {
-    content: ""; position: fixed; inset: -50%; z-index: 9990; pointer-events: none; opacity: var(--grain);
+    /* Lapisan cukup sebesar geseran animasi (6vw/6vh), bukan 4x layar: beban GPU jauh lebih kecil */
+    content: ""; position: fixed; inset: -7vh -7vw; z-index: 9990; pointer-events: none; opacity: var(--grain);
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     animation: grain 1.2s steps(6) infinite;
 }
 @keyframes grain {
     0%, 100% { transform: translate(0, 0); }
-    20% { transform: translate(-3%, 2%); }
-    40% { transform: translate(2%, -3%); }
-    60% { transform: translate(-2%, -2%); }
-    80% { transform: translate(3%, 3%); }
+    20% { transform: translate(-6vw, 4vh); }
+    40% { transform: translate(4vw, -6vh); }
+    60% { transform: translate(-4vw, -4vh); }
+    80% { transform: translate(6vw, 6vh); }
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
@@ -386,16 +387,20 @@ main { padding-top: var(--header-h); min-height: 70vh; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 3rem; align-items: center; position: relative; z-index: 2; }
 .hero-kanji { position: absolute; top: 2%; left: -2%; font-size: clamp(10rem, 34vw, 30rem); z-index: 0; }
 .hero-floor {
-    position: absolute; left: -50%; right: -50%; bottom: -10%; height: 55%; z-index: 0; pointer-events: none;
+    position: absolute; left: -50%; right: -50%; bottom: -10%; height: 55%; z-index: 0; pointer-events: none; overflow: hidden;
+    transform: perspective(500px) rotateX(62deg); transform-origin: bottom;
+    mask-image: linear-gradient(to top, #000 10%, transparent 85%);
+}
+/* Grid digeser pakai transform (jalan di GPU), bukan background-position yang memaksa repaint tiap frame */
+.hero-floor::before {
+    content: ""; position: absolute; inset: -64px 0 0 0;
     background-image:
         linear-gradient(rgba(255, 46, 136, .35) 1px, transparent 1px),
         linear-gradient(90deg, rgba(34, 228, 255, .25) 1px, transparent 1px);
     background-size: 64px 64px;
-    transform: perspective(500px) rotateX(62deg); transform-origin: bottom;
-    mask-image: linear-gradient(to top, #000 10%, transparent 85%);
     animation: floor 4s linear infinite;
 }
-@keyframes floor { to { background-position: 0 64px, 0 0; } }
+@keyframes floor { to { transform: translateY(64px); } }
 .hero h1 { font-size: clamp(2.6rem, 6.4vw, 5.6rem); margin: 1.2rem 0 1.4rem; }
 .hero h1 .glow { color: var(--pink); text-shadow: 0 0 30px rgba(255, 46, 136, .6); }
 .hero h1 .stroke { color: transparent; -webkit-text-stroke: 1.5px var(--cyan); }
@@ -927,6 +932,8 @@ body:has(.chat-widget) .toast { bottom: 98px; }
 /* Mode "hemat animasi" dipilih pengguna lewat tombol di footer (disimpan di browser) */
 .reduce-motion *, .reduce-motion *::before, .reduce-motion *::after { animation: none !important; transition: none !important; }
 .reduce-motion body::after, .reduce-motion .petals { display: none; }
+/* Animasi berulang di bagian yang sedang di luar layar dijeda (tidak terlihat, jadi tampilan tetap sama) */
+.is-offscreen, .is-offscreen *, .is-offscreen::before, .is-offscreen *::before, .is-offscreen::after, .is-offscreen *::after { animation-play-state: paused !important; }
 
 /* Pergantian tema: warna ikut berpindah halus; dengan View Transitions jadi lingkaran membesar dari tombol */
 .theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after { transition: background-color .5s var(--ease), border-color .5s, color .4s, box-shadow .5s !important; }
